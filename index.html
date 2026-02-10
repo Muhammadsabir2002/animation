@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabir Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">Sabir</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+<script>
+  function toggleMenu() {
+    var navLinks = document.getElementById("navLinks");
+    navLinks.classList.toggle("show");
+  }
+</script>
+
+
+
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-text">
+        <h1 class="animate-text">Hi, I'm Sabir Naaz</h1>
+        <p>Modram Web Developer</p>
+    </div>
+    <div class="hero-img">
+        <img src="./61dfb594-46d9-4394-8210-f586f5dd525b.jfif" alt="Profile Picture">
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate web developer who creates responsive and professional websites using HTML, CSS and JavaScript.
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Sabir Naaz | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h3 class="footer-animate">Sabir Naaz</h3>
+            <p>
+                I design modern, responsive and animated websites using HTML, CSS and JavaScript.
+                Animations make websites more attractive, interactive and professional for users.
+            </p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact</h3>
+            <p>📱 WhatsApp: <a href="https://wa.me/923333782002" target="_blank">0333-3782002</a></p>
+            <p>📧 Email: sabir@email.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Sabir Naaz | All Rights Reserved</p>
+    </div>
+</footer>
+
+</body>
+</html>
+
